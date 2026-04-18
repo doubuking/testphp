@@ -2,7 +2,7 @@
     "name": "testphp/testphp",
     "description": "Skill check for RPA engineer recruitment",
     "require": {
-        "phpunit/phpunit": "^8.2"
+        "phpunit/phpunit": "^12.5"
     },
     "autoload": {
         "psr-4": {
